@@ -8,6 +8,7 @@ There are a few ways to set up a deck for House of Cards, but the easiest one is
 
 The easiest way to go is to use this picture as a template for all the cards. Put the stuff on it that you want to make clear which card it is.
 
+# Saving simple .png series deck
 Now save the card like this:
 A = 1, J = 11, Q = 12 and K = 13. All other cards have the number they have on the card (duh).
 Now save then with the first letter of the suit name along with the value of the card.
