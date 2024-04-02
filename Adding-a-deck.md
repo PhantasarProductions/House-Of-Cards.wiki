@@ -5,6 +5,7 @@ There are a few ways to set up a deck for House of Cards, but the easiest one is
 # Template
 
 ![image](https://github.com/PhantasarProductions/House-Of-Cards/assets/11202073/767dca5d-0510-4e70-a9c0-9d99350a9fbd)
+
 The easiest way to go is to use this picture as a template for all the cards. Put the stuff on it that you want to make clear which card it is.
 
 Now save the card like this:
