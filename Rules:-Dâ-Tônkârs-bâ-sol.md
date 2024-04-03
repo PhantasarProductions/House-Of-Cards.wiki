@@ -13,7 +13,9 @@ Now you can put every card on any card that is one value higher than the card yo
 
 You can stack cards on the stack place (the rectangle bottom-left), but remember the cards may only be brought back onto the tableau in reversed order as that you stacked them. Please note, that as soon as one column is cleared of cards, the last stacked card must first be placed there. If no cards have been stacked, you can just move any card there.
 
-The game is won if you have four series of 15 till 1 sorted by element.
+The game is won if you have four series of 15 till 1 sorted by element. (see image below)
+![image](https://github.com/PhantasarProductions/House-Of-Cards/assets/11202073/9003ec41-e904-4759-8f1c-224975e35e31)
+
 
 # Optional alternate rules
 - The "Friendly Stack" rule is often considered a "chicken" rule. If you use that rule you don't have the obligation to bring a stack card back in the game on an empty column. 
